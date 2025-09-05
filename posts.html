@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Posts - Mini Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <h1>Posts</h1>
+        <a href="index.html">Dashboard</a>
+        <a href="users.html">Users</a>
+        <a href="favorites.html">Favorites</a>
+        <button id="themeToggle">🌙 Dark/Light</button>
+    </nav>
+    <!-- Loader -->
+    <div id="loader" class="loader">Loading...</div>
+
+    <main>
+        <!-- 🔍 Search -->
+        <input type="text" id="searchPost" placeholder="Search posts..." />
+
+        <!-- 📌 Add Post Form -->
+        <form id="addPostForm">
+            <input type="text" id="postTitle" placeholder="Post title" required />
+            <textarea id="postBody" placeholder="Post content" required></textarea>
+            <button type="submit">Add Post</button>
+        </form>
+
+        <!-- 📋 Posts List -->
+        <div id="postsContainer"></div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <script src="posts.js"></script>
+</body>
+</html>

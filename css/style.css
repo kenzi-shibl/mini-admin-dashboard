@@ -1,0 +1,167 @@
+:root {
+    --bg: #ffffff;
+    --text: #111827;
+    --card: #f3f4f6;
+    --accent: #2b6cb0;
+}
+
+[data-theme="dark"] {
+    --bg: #0b1220;
+    --text: #e6eef8;
+    --card: #111827;
+    --accent: #8b5cf6;
+}
+
+* {
+    box-sizing: border-box
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text)
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background: var(--card);
+    gap: 12px
+}
+
+    .nav a {
+        margin: 0 8px;
+        text-decoration: none;
+        color: var(--text)
+    }
+
+.container {
+    padding: 20px
+}
+
+.stats {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 18px
+}
+
+.card {
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    min-width: 160px;
+    background: var(--card)
+}
+
+.num {
+    font-size: 24px;
+    font-weight: 700
+}
+
+.loader {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.15);
+    z-index: 9999
+}
+
+.spinner {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 6px solid rgba(0,0,0,0.1);
+    border-top-color: var(--accent);
+    animation: spin 1s linear infinite
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+#loader.hidden {
+    display: none
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(240px,1fr));
+    gap: 12px
+}
+
+.post-card {
+    background: var(--card);
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06)
+}
+
+.posts-controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 12px
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(0,0,0,0.08)
+}
+
+button {
+    cursor: pointer;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 0;
+    background: var(--accent);
+    color: #fff
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.35);
+    z-index: 10000
+}
+
+    .modal .modal-content {
+        background: var(--bg);
+        padding: 16px;
+        border-radius: 8px;
+        min-width: 320px
+    }
+
+        .modal .modal-content h3 {
+            margin-top: 0
+        }
+
+    .modal .modal-actions {
+        display: flex;
+        gap: 8px;
+        justify-content: flex-end;
+        margin-top: 8px
+    }
+
+    .modal.show {
+        display: flex
+    }
+
+/* DataTables small fix for RTL */
+.dataTables_wrapper .dataTables_filter {
+    float: left
+}

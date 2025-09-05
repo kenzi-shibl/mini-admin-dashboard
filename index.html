@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Admin Dashboard</title>
+
+  <!-- CSS Libraries -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css"/>
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <!-- Toastr -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h1>🚀 Mini Admin Dashboard</h1>
+    <ul>
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="users.html">Users</a></li>
+      <li><a href="posts.html">Posts</a></li>
+      <li><button id="toggle-theme">🌙 Dark/Light</button></li>
+    </ul>
+  </nav>
+
+  <!-- Loader -->
+  <div id="loader" class="loader">Loading...</div>
+
+  <!-- Dashboard Content -->
+  <main class="dashboard">
+    <section class="stats">
+      <div class="card animate__animated animate__fadeIn">
+        <h2 id="usersCount">0</h2>
+        <p>Users</p>
+      </div>
+      <div class="card animate__animated animate__fadeIn">
+        <h2 id="postsCount">0</h2>
+        <p>Posts</p>
+      </div>
+      <div class="card animate__animated animate__fadeIn">
+        <h2 id="commentsCount">0</h2>
+        <p>Comments</p>
+      </div>
+    </section>
+
+    <section class="latest-posts">
+      <h2>📌 Latest Posts</h2>
+      <ul id="latestPosts"></ul>
+    </section>
+  </main>
+
+  <!-- JS -->
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

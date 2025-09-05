@@ -1,0 +1,9 @@
+# Ignore Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Ignore system files
+Thumbs.db
+.DS_Store
+
